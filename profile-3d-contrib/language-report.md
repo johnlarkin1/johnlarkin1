@@ -1,6 +1,6 @@
 # Language Distribution Report
 
-Generated: 2026-12-11T21:38:25.104Z
+Generated: 2026-12-12T20:20:04.616Z
 
 - **Repos analyzed:** 88
 - **Repos skipped** (no language data or all excluded): 7
@@ -10,16 +10,16 @@ Generated: 2026-12-11T21:38:25.104Z
 
 | Rank | Language | Weighted Contributions | % | # Repos |
 |------|----------|----------------------|---|---------|
-| 1 | TypeScript | 1326.46 | 40.9% | 29 |
-| 2 | Python | 876.07 | 27.0% | 70 |
-| 3 | Rust | 248.53 | 7.7% | 11 |
-| 4 | JavaScript | 221.87 | 6.8% | 44 |
-| 5 | Swift | 193.52 | 6.0% | 4 |
+| 1 | TypeScript | 1327.28 | 40.9% | 29 |
+| 2 | Python | 876.50 | 27.0% | 70 |
+| 3 | Rust | 249.22 | 7.7% | 11 |
+| 4 | JavaScript | 221.89 | 6.8% | 44 |
+| 5 | Swift | 193.51 | 6.0% | 4 |
 | 6 | HCL | 128.81 | 4.0% | 11 |
 | 7 | Go | 117.56 | 3.6% | 6 |
-| 8 | Shell | 65.11 | 2.0% | 37 |
+| 8 | Shell | 65.14 | 2.0% | 37 |
 | 9 | Jupyter Notebook | 18.45 | 0.6% | 4 |
-| 10 | Makefile | 16.60 | 0.5% | 39 |
+| 10 | Makefile | 16.61 | 0.5% | 39 |
 | 11 | PLpgSQL | 10.35 | 0.3% | 5 |
 | 12 | Dockerfile | 5.27 | 0.2% | 20 |
 | 13 | Jinja | 3.96 | 0.1% | 2 |
@@ -47,7 +47,7 @@ Generated: 2026-12-11T21:38:25.104Z
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
 | Rebar-Team/app | 781.88 | 41.5 MB |
-| johnlarkin1/be-right-back-internal | 176.35 | 2.0 MB |
+| johnlarkin1/be-right-back-internal | 177.17 | 2.0 MB |
 | johnlarkin1/afuera | 47.07 | 391.3 KB |
 | johnlarkin1/onco-menopause-risk-calculator | 46.43 | 232.4 KB |
 | johnlarkin1/rebar | 39.85 | 590.7 KB |
@@ -63,7 +63,7 @@ Generated: 2026-12-11T21:38:25.104Z
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
 | Rebar-Team/rebar-lambdas | 204.16 | 6.4 MB |
-| johnlarkin1/be-right-back-internal | 93.10 | 1.1 MB |
+| johnlarkin1/be-right-back-internal | 93.52 | 1.1 MB |
 | Rebar-Team/rebar-bid-triage | 80.95 | 759.5 KB |
 | johnlarkin1/wnn-connectome | 70.44 | 1.2 MB |
 | Rebar-Team/rebar-interviews | 43.62 | 397.4 KB |
@@ -78,7 +78,7 @@ Generated: 2026-12-11T21:38:25.104Z
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
-| johnlarkin1/be-right-back-internal | 153.55 | 1.8 MB |
+| johnlarkin1/be-right-back-internal | 154.25 | 1.8 MB |
 | johnlarkin1/topspin-trading | 37.24 | 1.1 MB |
 | johnlarkin1/antssembly-moment | 20.17 | 128.2 KB |
 | johnlarkin1/rebar | 18.66 | 276.6 KB |
@@ -102,7 +102,7 @@ Generated: 2026-12-11T21:38:25.104Z
 | Rebar-Team/rebar-cc-extensions | 7.04 | 60.0 KB |
 | johnlarkin1/github-pr-colorizer | 6.75 | 13.2 KB |
 | johnlarkin1/sync-bakeoff | 4.72 | 11.2 KB |
-| johnlarkin1/be-right-back-internal | 3.93 | 45.9 KB |
+| johnlarkin1/be-right-back-internal | 3.95 | 45.9 KB |
 | johnlarkin1/odozi | 3.64 | 28.1 KB |
 | ... and 34 more repos | | |
 
@@ -113,7 +113,7 @@ Generated: 2026-12-11T21:38:25.104Z
 | johnlarkin1/odozi | 144.29 | 1.1 MB |
 | johnlarkin1/afuera | 38.23 | 317.8 KB |
 | doe-ai/doe-mono | 10.10 | 366.9 KB |
-| steipete/CodexBar | 0.89 | 37.1 MB |
+| steipete/CodexBar | 0.89 | 35.8 MB |
 
 ### HCL — 4.0%
 
@@ -148,7 +148,7 @@ Generated: 2026-12-11T21:38:25.104Z
 |------|----------------------|-------|
 | Rebar-Team/rebar-lambdas | 17.33 | 552.2 KB |
 | johnlarkin1/claude-code-extensions | 13 | 45.1 KB |
-| johnlarkin1/be-right-back-internal | 6.81 | 79.5 KB |
+| johnlarkin1/be-right-back-internal | 6.84 | 79.5 KB |
 | Rebar-Team/rebar-reusable-ghas | 4.95 | 2.3 KB |
 | Rebar-Team/rebar-cc-extensions | 4.91 | 41.8 KB |
 | johnlarkin1/claude-extended-flags | 4 | 35.7 KB |
@@ -172,7 +172,7 @@ Generated: 2026-12-11T21:38:25.104Z
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
 | johnlarkin1/anduril-ai-gp | 5.67 | 2.7 KB |
-| johnlarkin1/be-right-back-internal | 2.17 | 25.3 KB |
+| johnlarkin1/be-right-back-internal | 2.18 | 25.3 KB |
 | johnlarkin1/afuera | 1.70 | 14.1 KB |
 | johnlarkin1/larkin-mcp | 1.57 | 10.0 KB |
 | johnlarkin1/odozi | 1.30 | 10.0 KB |
@@ -248,7 +248,7 @@ Generated: 2026-12-11T21:38:25.104Z
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
-| gnachman/iTerm2 | 0.65 | 20.8 MB |
+| gnachman/iTerm2 | 0.65 | 21.0 MB |
 
 ### MDX — 0.0%
 
@@ -306,7 +306,7 @@ Generated: 2026-12-11T21:38:25.104Z
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
-| steipete/CodexBar | 0.00 | 82.9 KB |
+| steipete/CodexBar | 0.00 | 90.5 KB |
 
 ### Perl — 0.0%
 
@@ -331,17 +331,17 @@ Generated: 2026-12-11T21:38:25.104Z
 | Shell | 4.1 KB | 0.0% | 0.08 |
 | Python | 63.7 KB | 0.1% | 1.17 |
 
-### johnlarkin1/be-right-back-internal — 436 commits
+### johnlarkin1/be-right-back-internal — 438 commits
 
 | Language | Bytes | % of Repo | Weighted Contributions |
 |----------|-------|-----------|----------------------|
-| Makefile | 25.3 KB | 0.5% | 2.17 |
-| Rust | 1.8 MB | 35.2% | 153.55 |
-| JavaScript | 45.9 KB | 0.9% | 3.93 |
-| TypeScript | 2.0 MB | 40.4% | 176.35 |
-| Python | 1.1 MB | 21.4% | 93.10 |
-| Shell | 79.5 KB | 1.6% | 6.81 |
-| Dockerfile | 1.1 KB | 0.0% | 0.09 |
+| Makefile | 25.3 KB | 0.5% | 2.18 |
+| Rust | 1.8 MB | 35.2% | 154.25 |
+| JavaScript | 45.9 KB | 0.9% | 3.95 |
+| TypeScript | 2.0 MB | 40.4% | 177.17 |
+| Python | 1.1 MB | 21.4% | 93.52 |
+| Shell | 79.5 KB | 1.6% | 6.84 |
+| Dockerfile | 1.1 KB | 0.0% | 0.10 |
 
 ### Rebar-Team/rebar-lambdas — 282 commits
 
