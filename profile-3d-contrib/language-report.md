@@ -1,6 +1,6 @@
 # Language Distribution Report
 
-Generated: 2026-12-16T00:52:57.510Z
+Generated: 2026-12-16T15:44:49.691Z
 
 - **Repos analyzed:** 88
 - **Repos skipped** (no language data or all excluded): 7
@@ -10,16 +10,16 @@ Generated: 2026-12-16T00:52:57.510Z
 
 | Rank | Language | Weighted Contributions | % | # Repos |
 |------|----------|----------------------|---|---------|
-| 1 | TypeScript | 1333.41 | 41.1% | 29 |
-| 2 | Python | 890.56 | 27.5% | 70 |
-| 3 | Rust | 239.35 | 7.4% | 11 |
-| 4 | JavaScript | 213.38 | 6.6% | 44 |
-| 5 | Swift | 193.51 | 6.0% | 4 |
-| 6 | HCL | 128.94 | 4.0% | 11 |
+| 1 | TypeScript | 1337.87 | 41.1% | 29 |
+| 2 | Python | 894.12 | 27.5% | 70 |
+| 3 | Rust | 242.90 | 7.5% | 11 |
+| 4 | JavaScript | 213.46 | 6.6% | 44 |
+| 5 | Swift | 193.51 | 5.9% | 4 |
+| 6 | HCL | 129.06 | 4.0% | 11 |
 | 7 | Go | 117.75 | 3.6% | 6 |
-| 8 | Shell | 64.29 | 2.0% | 37 |
+| 8 | Shell | 64.45 | 2.0% | 37 |
 | 9 | Jupyter Notebook | 18.44 | 0.6% | 4 |
-| 10 | Makefile | 16.38 | 0.5% | 39 |
+| 10 | Makefile | 16.44 | 0.5% | 39 |
 | 11 | PLpgSQL | 10.32 | 0.3% | 5 |
 | 12 | Dockerfile | 5.28 | 0.2% | 20 |
 | 13 | Jinja | 3.96 | 0.1% | 2 |
@@ -46,8 +46,8 @@ Generated: 2026-12-16T00:52:57.510Z
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
-| Rebar-Team/app | 784.06 | 42.3 MB |
-| johnlarkin1/be-right-back-internal | 179.72 | 1.9 MB |
+| Rebar-Team/app | 784.07 | 42.4 MB |
+| johnlarkin1/be-right-back-internal | 184.18 | 1.9 MB |
 | johnlarkin1/afuera | 47.07 | 391.3 KB |
 | johnlarkin1/onco-menopause-risk-calculator | 46.43 | 232.4 KB |
 | johnlarkin1/rebar | 39.85 | 590.7 KB |
@@ -63,7 +63,7 @@ Generated: 2026-12-16T00:52:57.510Z
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
 | Rebar-Team/rebar-lambdas | 204.40 | 6.4 MB |
-| johnlarkin1/be-right-back-internal | 106.20 | 1.1 MB |
+| johnlarkin1/be-right-back-internal | 107.91 | 1.1 MB |
 | Rebar-Team/rebar-bid-triage | 80.95 | 759.5 KB |
 | johnlarkin1/wnn-connectome | 70.44 | 1.2 MB |
 | Rebar-Team/rebar-interviews | 43.62 | 397.4 KB |
@@ -74,18 +74,18 @@ Generated: 2026-12-16T00:52:57.510Z
 | Rebar-Team/rebar | 19.92 | 2.7 MB |
 | ... and 60 more repos | | |
 
-### Rust — 7.4%
+### Rust — 7.5%
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
-| johnlarkin1/be-right-back-internal | 144.37 | 1.5 MB |
+| johnlarkin1/be-right-back-internal | 147.90 | 1.5 MB |
 | johnlarkin1/topspin-trading | 37.24 | 1.1 MB |
 | johnlarkin1/antssembly-moment | 20.17 | 128.2 KB |
 | johnlarkin1/rebar | 18.66 | 276.6 KB |
 | johnlarkin1/odozi | 4.62 | 35.6 KB |
 | johnlarkin1/larkin-mcp | 3.32 | 21.1 KB |
 | johnlarkin1/collab-engine | 3.21 | 32.5 KB |
-| Rebar-Team/rebar-agentic-os | 2.71 | 6.5 MB |
+| Rebar-Team/rebar-agentic-os | 2.72 | 6.5 MB |
 | johnlarkin1/foom | 1.85 | 219.9 KB |
 | johnlarkin1/pdf-renderer-bakeoff | 1.78 | 10.7 KB |
 | ... and 1 more repos | | |
@@ -96,17 +96,17 @@ Generated: 2026-12-16T00:52:57.510Z
 |------|----------------------|-------|
 | Rebar-Team/y-redis-server | 96.82 | 2.5 MB |
 | johnlarkin1/johnlarkin1.github.io | 41.37 | 153.3 KB |
-| Rebar-Team/app | 9.71 | 536.8 KB |
+| Rebar-Team/app | 9.70 | 536.8 KB |
 | Rebar-Team/rebar-lambdas | 9.17 | 293.0 KB |
 | Rebar-Team/download-pdf | 8.04 | 25.0 KB |
 | Rebar-Team/rebar-cc-extensions | 7.04 | 60.0 KB |
 | johnlarkin1/github-pr-colorizer | 6.75 | 13.2 KB |
 | johnlarkin1/sync-bakeoff | 4.72 | 11.2 KB |
 | johnlarkin1/odozi | 3.64 | 28.1 KB |
-| johnlarkin1/be-right-back-internal | 3.55 | 37.6 KB |
+| johnlarkin1/be-right-back-internal | 3.64 | 37.6 KB |
 | ... and 34 more repos | | |
 
-### Swift — 6.0%
+### Swift — 5.9%
 
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
@@ -128,7 +128,7 @@ Generated: 2026-12-16T00:52:57.510Z
 | Rebar-Team/rebar-interviews | 2.17 | 19.7 KB |
 | johnlarkin1/topspin-trading | 1.94 | 61.2 KB |
 | Rebar-Team/rebar-dashboard | 0.69 | 21.5 KB |
-| Rebar-Team/manufacturer-web-scraper | 0.12 | 43.4 KB |
+| Rebar-Team/manufacturer-web-scraper | 0.24 | 43.8 KB |
 | ... and 1 more repos | | |
 
 ### Go — 3.6%
@@ -148,7 +148,7 @@ Generated: 2026-12-16T00:52:57.510Z
 |------|----------------------|-------|
 | Rebar-Team/rebar-lambdas | 17.28 | 552.2 KB |
 | johnlarkin1/claude-code-extensions | 13 | 45.1 KB |
-| johnlarkin1/be-right-back-internal | 6.07 | 64.2 KB |
+| johnlarkin1/be-right-back-internal | 6.23 | 64.3 KB |
 | Rebar-Team/rebar-reusable-ghas | 4.95 | 2.3 KB |
 | Rebar-Team/rebar-cc-extensions | 4.91 | 41.8 KB |
 | johnlarkin1/claude-extended-flags | 4 | 35.7 KB |
@@ -172,7 +172,7 @@ Generated: 2026-12-16T00:52:57.510Z
 | Repo | Weighted Contributions | Bytes |
 |------|----------------------|-------|
 | johnlarkin1/anduril-ai-gp | 5.67 | 2.7 KB |
-| johnlarkin1/be-right-back-internal | 2.00 | 21.2 KB |
+| johnlarkin1/be-right-back-internal | 2.05 | 21.2 KB |
 | johnlarkin1/afuera | 1.70 | 14.1 KB |
 | johnlarkin1/larkin-mcp | 1.57 | 10.0 KB |
 | johnlarkin1/odozi | 1.30 | 10.0 KB |
@@ -326,21 +326,21 @@ Generated: 2026-12-16T00:52:57.510Z
 
 | Language | Bytes | % of Repo | Weighted Contributions |
 |----------|-------|-----------|----------------------|
-| TypeScript | 42.3 MB | 98.6% | 784.06 |
-| JavaScript | 536.8 KB | 1.2% | 9.71 |
+| TypeScript | 42.4 MB | 98.6% | 784.07 |
+| JavaScript | 536.8 KB | 1.2% | 9.70 |
 | Shell | 4.1 KB | 0.0% | 0.07 |
 | Python | 63.7 KB | 0.1% | 1.15 |
 
-### johnlarkin1/be-right-back-internal — 442 commits
+### johnlarkin1/be-right-back-internal — 452 commits
 
 | Language | Bytes | % of Repo | Weighted Contributions |
 |----------|-------|-----------|----------------------|
-| Makefile | 21.2 KB | 0.5% | 2.00 |
-| Rust | 1.5 MB | 32.7% | 144.37 |
-| JavaScript | 37.6 KB | 0.8% | 3.55 |
-| TypeScript | 1.9 MB | 40.7% | 179.72 |
-| Python | 1.1 MB | 24.0% | 106.20 |
-| Shell | 64.2 KB | 1.4% | 6.07 |
+| Makefile | 21.2 KB | 0.5% | 2.05 |
+| Rust | 1.5 MB | 32.7% | 147.90 |
+| JavaScript | 37.6 KB | 0.8% | 3.64 |
+| TypeScript | 1.9 MB | 40.7% | 184.18 |
+| Python | 1.1 MB | 23.9% | 107.91 |
+| Shell | 64.3 KB | 1.4% | 6.23 |
 | Dockerfile | 1.0 KB | 0.0% | 0.10 |
 
 ### Rebar-Team/rebar-lambdas — 282 commits
@@ -441,16 +441,6 @@ Generated: 2026-12-16T00:52:57.510Z
 | PLpgSQL | 61.1 KB | 5.2% | 4.12 |
 | Rust | 276.6 KB | 23.6% | 18.66 |
 
-### Rebar-Team/rebar-infra — 57 commits
-
-| Language | Bytes | % of Repo | Weighted Contributions |
-|----------|-------|-----------|----------------------|
-| HCL | 1.7 MB | 91.9% | 52.37 |
-| Shell | 20.6 KB | 1.1% | 0.63 |
-| Python | 81.6 KB | 4.3% | 2.48 |
-| PLpgSQL | 9.1 KB | 0.5% | 0.28 |
-| JavaScript | 41.3 KB | 2.2% | 1.25 |
-
 ### johnlarkin1/topspin-trading — 57 commits
 
 | Language | Bytes | % of Repo | Weighted Contributions |
@@ -464,6 +454,16 @@ Generated: 2026-12-16T00:52:57.510Z
 | Go Template | 463 B | 0.0% | 0.01 |
 | HCL | 61.2 KB | 3.4% | 1.94 |
 | Astro | 33.3 KB | 1.9% | 1.06 |
+
+### Rebar-Team/rebar-infra — 57 commits
+
+| Language | Bytes | % of Repo | Weighted Contributions |
+|----------|-------|-----------|----------------------|
+| HCL | 1.7 MB | 91.9% | 52.37 |
+| Shell | 20.6 KB | 1.1% | 0.63 |
+| Python | 81.6 KB | 4.3% | 2.48 |
+| PLpgSQL | 9.1 KB | 0.5% | 0.28 |
+| JavaScript | 41.3 KB | 2.2% | 1.25 |
 
 ### Rebar-Team/rebar-interviews — 54 commits
 
@@ -565,7 +565,7 @@ Generated: 2026-12-16T00:52:57.510Z
 | Language | Bytes | % of Repo | Weighted Contributions |
 |----------|-------|-----------|----------------------|
 | Python | 16.7 MB | 99.4% | 28.82 |
-| Shell | 32.7 KB | 0.2% | 0.06 |
+| Shell | 32.7 KB | 0.2% | 0.05 |
 | Io | 2.6 KB | 0.0% | 0.00 |
 | JavaScript | 71.9 KB | 0.4% | 0.12 |
 
